@@ -1,0 +1,56 @@
+
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    text-align: center;
+    margin: 0;
+}
+
+h1 {
+    background: #ff7043;
+    color: white;
+    padding: 25px;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+    border-radius: 10px;
+}
+
+input, select {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    background: #ff7043;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+}
+
+.food-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.food-card {
+    background: white;
+    width: 200px;
+    padding: 20px;
+    margin: 12px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+a {
+    color: #e64a19;
+    text-decoration: none;
+    font-weight: bold;
+}

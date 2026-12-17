@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Food Recommendation</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h1>AI Food Recommendation System</h1>
+
+<h2>Find Your Favourite Food</h2>
+
+<form action="/recommend" method="POST">
+
+    <label>Food Category:</label>
+
+    <select name="category">
+        <option>Fast Food</option>
+        <option>Indian</option>
+        <option>Snacks</option>
+        <option>Italian</option>
+        <option>Chinese</option>
+    </select>
+
+    <label>Food Type:</label>
+
+    <select name="food_type">
+        <option>Veg</option>
+        <option>Non-Veg</option>
+    </select>
+
+    <label>Your Budget:</label>
+
+    <input type="number" name="budget"
+    placeholder="Enter your budget" required>
+
+    <button type="submit">
+        Get AI Recommendations
+    </button>
+
+</form>
+
+<h2>{{ message or "Available Food Items" }}</h2>
+
+<div class="food-container">
+
+{% for food in foods %}
+
+<div class="food-card">
+
+    <h3>{{ food[1] }}</h3>
+
+    <p>Category: {{ food[2] }}</p>
+
+    <p>Type: {{ food[3] }}</p>
+
+    <p>Price: ₹{{ food[4] }}</p>
+
+    <a href="/add/{{ food[0] }}">
+        Add To Cart
+    </a>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+<br>
+
+<a href="/cart">View Shopping Cart</a>
+
+</body>
+</html>

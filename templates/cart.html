@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Food Cart</title>
+</head>
+<body>
+
+<h1>My Shopping Cart</h1>
+
+{% for food in items %}
+
+<h3>{{ food[1] }} - ₹{{ food[4] }}</h3>
+
+{% endfor %}
+
+<h2>Total Amount: ₹{{ total }}</h2>
+
+<form action="/order" method="POST">
+    <button type="submit">Place Order</button>
+</form>
+
+<a href="/">Continue Shopping</a>
+
+</body>
+</html>
